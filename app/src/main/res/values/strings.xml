@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Aura</string>
+    <string name="guest_profile_name">Guest</string>
+    <string name="default_profile_name">Personal</string>
+    <string name="new_tab_title">New Tab</string>
+    <string name="private_tab_title">Private Tab</string>
+    <string name="address_bar_hint">Search or enter address</string>
+    <string name="private_badge">Private</string>
+    <string name="guest_badge">Temporary</string>
+    <string name="open_in_browser">Open in system browser</string>
+    <string name="retry">Retry</string>
+    <string name="clear_history">Clear history</string>
+    <string name="find_in_page">Find in page</string>
+    <string name="desktop_site">Desktop site</string>
+</resources>

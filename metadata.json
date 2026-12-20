@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "A modern mobile-first multi-profile Android browser with isolated profiles, private tabs, bookmarks, reading list, history, and downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
